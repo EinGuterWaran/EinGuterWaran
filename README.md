@@ -47,4 +47,4 @@ BSc Computer Science, RWTH Aachen
 
 ---
 
-💬 Building something with AI? [Let's talk.](https://featherflow.com)
+💬 Building something with AI? [Let's talk.](https://featherflow.com/contact-us)
