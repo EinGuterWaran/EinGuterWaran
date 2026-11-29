@@ -4,7 +4,7 @@ Founder of [FeatherFlow](http://featherflow.com/). We design and build AI produc
 
 I share what I do, learn and know on:
 
-🐦 [Twitter/X](https://twitter.com/JanuBuilds) · 📺 [YouTube](https://youtube.com/@janubuilds) · 🧑‍💼 [LinkedIn](https://www.linkedin.com/in/janu-lingeswaran/)
+🌐 [lingeswaran.com](https://lingeswaran.com) · 🐦 [Twitter/X](https://twitter.com/JanuBuilds) · 📺 [YouTube](https://youtube.com/@janubuilds) · 🧑‍💼 [LinkedIn](https://www.linkedin.com/in/janu-lingeswaran/)
 
 ### 🌌 The Januverse
 
