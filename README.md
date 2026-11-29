@@ -16,6 +16,24 @@ I share what I do, learn and know on:
     <td><a href="https://featherflow.com">featherflow.com</a></td>
   </tr>
   <tr>
+    <td><img src="https://www.google.com/s2/favicons?domain=fairfuttern.de&sz=64" width="40" height="40" alt="Fairfuttern Logo"></td>
+    <td><b>Fairfuttern</b></td>
+    <td>Order directly from local restaurants, without the delivery app fees</td>
+    <td><a href="https://fairfuttern.de">fairfuttern.de</a></td>
+  </tr>
+  <tr>
+    <td><img src="https://www.google.com/s2/favicons?domain=aistartupseurope.com&sz=64" width="40" height="40" alt="AI Startups Europe Logo"></td>
+    <td><b>AI Startups Europe</b></td>
+    <td>The directory of European AI startups</td>
+    <td><a href="https://aistartupseurope.com">aistartupseurope.com</a></td>
+  </tr>
+  <tr>
+    <td><img src="https://www.google.com/s2/favicons?domain=klamottenwetter.de&sz=64" width="40" height="40" alt="Klamottenwetter Logo"></td>
+    <td><b>Klamottenwetter</b></td>
+    <td>What to wear for today's weather</td>
+    <td><a href="https://klamottenwetter.de">klamottenwetter.de</a></td>
+  </tr>
+  <tr>
     <td><img src="https://boilerplatehub.com/logo.png" width="40" height="40" alt="BoilerplateHub Logo"></td>
     <td><b>BoilerplateHub</b></td>
     <td>The directory of boilerplates & SaaS starter kits</td>
