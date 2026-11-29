@@ -16,22 +16,10 @@ I share what I do, learn and know on:
     <td><a href="https://featherflow.com">featherflow.com</a></td>
   </tr>
   <tr>
-    <td><img src="fairfuttern.png" width="40" height="40" alt="Fairfuttern Logo"></td>
-    <td><b>Fairfuttern</b></td>
-    <td>Cologne restaurants you can order from directly, without Lieferando</td>
-    <td><a href="https://fairfuttern.de">fairfuttern.de</a></td>
-  </tr>
-  <tr>
-    <td><img src="aistartupseurope.png" width="40" height="40" alt="AI Startups Europe Logo"></td>
-    <td><b>AI Startups Europe</b></td>
-    <td>Europe's most interesting AI startups, sorted by category, industry and funding stage</td>
-    <td><a href="https://aistartupseurope.com">aistartupseurope.com</a></td>
-  </tr>
-  <tr>
-    <td><img src="klamottenwetter.png" width="40" height="40" alt="Klamottenwetter Logo"></td>
-    <td><b>Klamottenwetter</b></td>
-    <td>Recommends what to wear for the weather where you are</td>
-    <td><a href="https://klamottenwetter.de">klamottenwetter.de</a></td>
+    <td><img src="effortless.png" width="40" height="40" alt="Effortless Backlinks Logo"></td>
+    <td><b>Effortless Backlinks</b></td>
+    <td>Rank higher and get more organic traffic in 30 days</td>
+    <td><a href="https://www.effortlessbacklinks.com/">effortlessbacklinks.com</a></td>
   </tr>
   <tr>
     <td><img src="https://boilerplatehub.com/logo.png" width="40" height="40" alt="BoilerplateHub Logo"></td>
@@ -40,16 +28,28 @@ I share what I do, learn and know on:
     <td><a href="https://boilerplatehub.com">boilerplatehub.com</a></td>
   </tr>
   <tr>
-    <td><img src="effortless.png" width="40" height="40" alt="Effortless Backlinks Logo"></td>
-    <td><b>Effortless Backlinks</b></td>
-    <td>Rank higher and get more organic traffic in 30 days</td>
-    <td><a href="https://www.effortlessbacklinks.com/">effortlessbacklinks.com</a></td>
-  </tr>
-  <tr>
     <td><img src="streamwhirl.svg" width="40" height="40" alt="StreamWhirl Logo"></td>
     <td><b>StreamWhirl</b></td>
     <td>Real-time TikTok live viewer analytics, rankings & discovery</td>
     <td><a href="https://streamwhirl.com">streamwhirl.com</a></td>
+  </tr>
+  <tr>
+    <td><img src="fairfuttern.png" width="40" height="40" alt="Fairfuttern Logo"></td>
+    <td><b>Fairfuttern</b></td>
+    <td>Cologne restaurants you can order from directly, without Lieferando</td>
+    <td><a href="https://fairfuttern.de">fairfuttern.de</a></td>
+  </tr>
+  <tr>
+    <td><img src="klamottenwetter.png" width="40" height="40" alt="Klamottenwetter Logo"></td>
+    <td><b>Klamottenwetter</b></td>
+    <td>Recommends what to wear for the weather where you are</td>
+    <td><a href="https://klamottenwetter.de">klamottenwetter.de</a></td>
+  </tr>
+  <tr>
+    <td><img src="aistartupseurope.png" width="40" height="40" alt="AI Startups Europe Logo"></td>
+    <td><b>AI Startups Europe</b></td>
+    <td>Europe's most interesting AI startups, sorted by category, industry and funding stage</td>
+    <td><a href="https://aistartupseurope.com">aistartupseurope.com</a></td>
   </tr>
   <tr>
     <td><b>IFG</b></td>
