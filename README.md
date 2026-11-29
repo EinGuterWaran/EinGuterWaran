@@ -43,7 +43,7 @@ I share what I do, learn and know on:
     <td><img src="klamottenwetter.png" width="40" height="40" alt="Klamottenwetter Logo"></td>
     <td><b>Klamottenwetter</b></td>
     <td>Recommends what to wear for the weather where you are</td>
-    <td><a href="https://klamottenwetter.de">klamottenwetter.de</a></td>
+    <td><a href="https://klamottenwetter.com">klamottenwetter.com</a></td>
   </tr>
   <tr>
     <td><img src="aistartupseurope.png" width="40" height="40" alt="AI Startups Europe Logo"></td>
