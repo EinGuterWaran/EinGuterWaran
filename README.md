@@ -36,7 +36,7 @@ I share what I do, learn and know on:
   <tr>
     <td><img src="fairfuttern.png" width="40" height="40" alt="Fairfuttern Logo"></td>
     <td><b>Fairfuttern</b></td>
-    <td>Cologne restaurants you can order from directly, without Lieferando</td>
+    <td>Restaurants in Germany you can order from directly, without Lieferando. Starting in Cologne</td>
     <td><a href="https://fairfuttern.de">fairfuttern.de</a></td>
   </tr>
   <tr>
