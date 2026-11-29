@@ -16,21 +16,21 @@ I share what I do, learn and know on:
     <td><a href="https://featherflow.com">featherflow.com</a></td>
   </tr>
   <tr>
-    <td><img src="https://www.google.com/s2/favicons?domain=fairfuttern.de&sz=64" width="40" height="40" alt="Fairfuttern Logo"></td>
+    <td><img src="fairfuttern.png" width="40" height="40" alt="Fairfuttern Logo"></td>
     <td><b>Fairfuttern</b></td>
-    <td>Order directly from local restaurants, without the delivery app fees</td>
+    <td>Cologne restaurants you can order from directly, without Lieferando</td>
     <td><a href="https://fairfuttern.de">fairfuttern.de</a></td>
   </tr>
   <tr>
-    <td><img src="https://www.google.com/s2/favicons?domain=aistartupseurope.com&sz=64" width="40" height="40" alt="AI Startups Europe Logo"></td>
+    <td><img src="aistartupseurope.png" width="40" height="40" alt="AI Startups Europe Logo"></td>
     <td><b>AI Startups Europe</b></td>
-    <td>The directory of European AI startups</td>
+    <td>Europe's most interesting AI startups, sorted by category, industry and funding stage</td>
     <td><a href="https://aistartupseurope.com">aistartupseurope.com</a></td>
   </tr>
   <tr>
-    <td><img src="https://www.google.com/s2/favicons?domain=klamottenwetter.de&sz=64" width="40" height="40" alt="Klamottenwetter Logo"></td>
+    <td><img src="klamottenwetter.png" width="40" height="40" alt="Klamottenwetter Logo"></td>
     <td><b>Klamottenwetter</b></td>
-    <td>What to wear for today's weather</td>
+    <td>Recommends what to wear for the weather where you are</td>
     <td><a href="https://klamottenwetter.de">klamottenwetter.de</a></td>
   </tr>
   <tr>
