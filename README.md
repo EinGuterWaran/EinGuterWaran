@@ -52,7 +52,7 @@ I share what I do, learn and know on:
     <td><a href="https://aistartupseurope.com">aistartupseurope.com</a></td>
   </tr>
   <tr>
-    <td><b>IFG</b></td>
+    <td><img src="indiefounders.png" width="40" height="40" alt="Indie Founders Logo"></td>
     <td><b>Indie Founders Germany</b></td>
     <td>Meetups for independent German founders</td>
     <td><a href="https://indiefounders.de">indiefounders.de</a></td>
